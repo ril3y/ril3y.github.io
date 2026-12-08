@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<script>
+// The g2neo site moved to the synthetos organization. Forward its old pages
+// to the same path there; every other missing page stays a plain 404.
+if (location.pathname.indexOf("/g2neo/") === 0) {
+  location.replace("https://synthetos.github.io" + location.pathname + location.search + location.hash);
+}
+</script>
+</head>
+<body>
+<p>Page not found.</p>
+<p>The g2neo site is now at <a href="https://synthetos.github.io/g2neo/">https://synthetos.github.io/g2neo/</a>.</p>
+</body>
+</html>
